@@ -1,0 +1,70 @@
+<!-- ✅ HEADER MÓVIL -->
+<header class="app-header mobile-only">
+  <h1>📊 Estadísticas</h1>
+</header>
+
+<!-- ✅ HEADER WEB -->
+<div class="web-header">
+  <h1>📊 Estadísticas</h1>
+</div>
+
+<div class="section año-selector">
+  <label>📅 Año:</label>
+
+  <select
+    [(ngModel)]="anioSeleccionado"
+    (ngModelChange)="calcularStatsPorAnio()">
+
+    <option *ngFor="let anio of aniosDisponibles"
+            [ngValue]="anio">
+      {{ anio }}
+    </option>
+
+  </select>
+</div>
+
+
+<div class="stats-wrapper">
+  <!-- Totales -->
+  <div class="totales">
+    <div class="card">🍜 Total<br><strong>{{ total }}</strong></div>
+    <div class="card">⭐ Nota media<br><strong>{{ notaMedia | number:'1.1-2' }}</strong></div>
+  </div>
+
+  <!-- Día más ramen -->
+  <div class="section">
+    <h2>📆 Día que más comes ramen</h2>
+    <div class="list">
+      <strong>{{ diaMasRamen }}</strong>
+    </div>
+  </div>
+
+  <!-- Gráfica por mes -->
+  <div class="section">
+    <h2>📅 Consumo por mes</h2>
+    <canvas id="chartMeses"></canvas>
+  </div>
+
+  <!-- Gráfica picante -->
+  <div class="section">
+    <h2>🌶️ Picante vs No picante</h2>
+    <canvas id="chartPicante"></canvas>
+  </div>
+
+  <!-- Top ramen -->
+  <div class="section">
+    <h2>🥇 Ramen más comidos</h2>
+    <div class="list" *ngFor="let r of topRamen">
+      {{ r.nombre }} — {{ r.cantidad }}
+    </div>
+  </div>
+
+  <!-- Marcas -->
+  <div class="section">
+    <h2>🏷️ Marcas más consumidas</h2>
+    <div class="list" *ngFor="let m of marcas">
+      {{ m.nombre }} — {{ m.cantidad }}
+    </div>
+  </div>
+
+</div>

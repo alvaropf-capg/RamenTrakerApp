@@ -1,0 +1,22 @@
+.mobile-menu {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 65px;
+  background: white;
+  border-top: 1px solid #ddd;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  a {
+    font-size: 1.9rem;
+    color: #444;
+
+    &.active {
+      color: #e76f51;
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<div class="layout-container">
+
+  <!-- SIDEBAR (solo web) -->
+  <app-sidebar *ngIf="!isMobile"></app-sidebar>
+
+  <!-- CONTENIDO CENTRAL -->
+  <div class="content" [class.full]="isMobile">
+    <router-outlet></router-outlet>
+  </div>
+
+  <!-- MENÚ INFERIOR (solo móvil) -->
+  <app-mobile-menu *ngIf="isMobile"></app-mobile-menu>
+</div>

@@ -1,0 +1,48 @@
+<div class="modal-wrapper">
+
+  <!-- Título -->
+  <h2 class="modal-title">🍜 Ramen comidos</h2>
+  <p class="subtitle">{{ data.fecha }}</p>
+
+  <!-- Si no hay consumos -->
+  <div class="empty" *ngIf="data.consumos.length === 0">
+    No se registraron ramenes este día.
+  </div>
+
+  <!-- Lista de consumos -->
+  <div class="ramen-list" *ngIf="data.consumos.length > 0">
+
+    <div class="ramen-card" *ngFor="let c of data.consumos; trackBy: trackByConsumo">
+
+      <!-- Imagen -->
+      <div class="ramen-image">
+        <img [src]="'http://localhost:8080/' + (c.fotoConsumo || c.fotoBase)" alt="ramen" />
+      </div>
+
+      <!-- Info -->
+      <div class="info">
+        <h3>{{ c.nombreRamenBase }}</h3>
+        <p class="nota">Nota: {{ c.notaCalificacion || '—' }}</p>
+        <p class="anotaciones">{{ c.anotaciones }}</p>
+      </div>
+
+      <!-- Menú contextual -->
+      <div class="menu-container">
+        <button class="menu-btn" (click)="toggleMenu(c)">⋮</button>
+
+        <div class="menu" *ngIf="c.showMenu">
+          <button (click)="editarConsumo(c)">✏️ Editar</button>
+          <button class="delete" (click)="borrarConsumo(c)">🗑️ Borrar</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Botón añadir -->
+  <button class="btn-add" (click)="addConsumo()">
+    ➕ Añadir ramen comido este día
+  </button>
+
+</div>

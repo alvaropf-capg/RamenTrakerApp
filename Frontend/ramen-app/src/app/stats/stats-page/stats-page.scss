@@ -1,0 +1,225 @@
+/* =========================================================
+   ✅ HEADER MÓVIL (igual que historial)
+========================================================= */
+.app-header {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .app-header.mobile-only {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 60px;
+
+    background: #e76f51;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9999;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  }
+
+  /* ✅ Empujar TODO el contenido debajo del header */
+  .stats-wrapper {
+    margin-top: 70px;
+  }
+}
+
+/* =========================================================
+   ✅ HEADER WEB (igual que historial)
+========================================================= */
+.web-header {
+  display: none;
+}
+
+@media (min-width: 481px) {
+  .web-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e76f51;
+    color: white;
+
+    padding: 16px 0;
+    margin: 0 auto 24px auto;
+
+    max-width: 850px;
+    border-radius: 12px;
+    font-size: 1.8rem;
+    font-weight: 700;
+
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+  }
+}
+
+/* =========================================================
+   ✅ CONTENEDOR GENERAL
+========================================================= */
+.stats-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 22px;
+}
+
+/* =========================================================
+   ✅ TÍTULO
+========================================================= */
+.title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #333;
+}
+
+/* =========================================================
+   ✅ TOTALES (CENTRADO REAL EN WEB)
+========================================================= */
+.totales {
+  display: grid;
+
+  /* ✅ EXACTAMENTE 2 tarjetas centradas */
+  grid-template-columns: repeat(2, 180px);
+
+  gap: 18px;
+
+  /* ✅ CLAVE DEL CENTRADO */
+  justify-content: center;
+  margin: 0 auto 10px auto;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+
+  text-align: center;
+  font-weight: 600;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.14);
+}
+
+/* =========================================================
+   ✅ SECCIONES
+========================================================= */
+.section {
+  margin-top: 36px;
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+
+  margin-bottom: 14px;
+
+  color: #e76f51;
+  border-left: 5px solid #e76f51;
+  padding-left: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =========================================================
+   ✅ LISTAS / RESULTADOS
+========================================================= */
+.list {
+  background: white;
+  padding: 14px;
+
+  border-radius: 12px;
+  margin-bottom: 12px;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+
+  font-size: 1rem;
+  font-weight: 500;
+  color: #444;
+
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.list:hover {
+  background: #fff4ef;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* =========================================================
+   ✅ GRÁFICAS
+========================================================= */
+canvas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 12px;
+}
+
+/* =========================================================
+   ✅ RESPONSIVE MÓVIL
+========================================================= */
+@media (max-width: 480px) {
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  /* ✅ En móvil las tarjetas van UNA debajo de otra */
+  .totales {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .section h2 {
+    font-size: 1.15rem;
+  }
+
+  .list {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+}
+
+.año-selector {
+  margin-top: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+
+  label {
+    font-weight: 600;
+    color: #444;
+  }
+
+  select {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+}

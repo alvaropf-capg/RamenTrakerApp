@@ -1,0 +1,53 @@
+h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancel {
+  background: #e0e0e0;
+}
+
+.cancel:hover {
+  background: #c7c7c7;
+}
+
+.delete {
+  background: #e0524d;
+  color: white;
+}
+
+.delete:hover {
+  background: #c4413d;
+}
+
+/* ✅ Título */
+.modal-title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #333;
+}
+
+.modal-wrapper {
+  padding: 24px 26px;
+  text-align: center;
+}
+

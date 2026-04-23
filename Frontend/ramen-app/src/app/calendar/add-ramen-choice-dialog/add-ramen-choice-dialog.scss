@@ -1,0 +1,60 @@
+/* ✅ Contenedor principal del modal */
+.modal-wrapper {
+  padding: 24px 26px; /* ✅ aire */
+  text-align: center;
+}
+
+/* ✅ Redondear y estilizar el cuadro real del diálogo */
+:host ::ng-deep .ramen-modal .mat-mdc-dialog-container {
+  border-radius: 18px !important;
+  padding: 0 !important;
+}
+
+/* ✅ Título */
+.modal-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #333;
+}
+
+/* ✅ Subtítulo */
+.subtitle {
+  margin: 0 0 22px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ✅ Botones */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.option-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.05rem;
+
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  transition: 0.15s ease;
+
+  &:hover {
+    background: #fafafa;
+    transform: translateY(-2px);
+  }
+}
+
+.icon {
+  font-size: 1.25rem;
+}

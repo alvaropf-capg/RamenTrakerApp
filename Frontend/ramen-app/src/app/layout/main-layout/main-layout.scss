@@ -1,0 +1,14 @@
+.layout-container {
+  display: flex;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 220px;
+
+  &.full {
+    margin-left: 0;
+    margin-bottom: 70px; // espacio para menú móvil
+  }
+}

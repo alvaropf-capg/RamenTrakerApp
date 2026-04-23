@@ -1,0 +1,55 @@
+<div class="modal-wrapper">
+
+  <h2 class="modal-title">🍜 Añadir ramen comido</h2>
+
+  <!-- ✅ Ramen seleccionado -->
+  <p class="subtitle">
+    {{ ramenSeleccionado.nombre || ramenSeleccionado.nombreRamenBase }}
+  </p>
+
+
+
+  <!-- ✅ Nota -->
+  <div class="form-group">
+    <label>Nota (0–10)</label>
+    <input
+      type="number"
+      min="0"
+      max="10"
+      [(ngModel)]="nota"
+      placeholder="Ej. 8"
+    />
+  </div>
+
+  <!-- ✅ Anotaciones -->
+  <div class="form-group">
+    <label>Anotaciones</label>
+    <textarea
+      rows="3"
+      [(ngModel)]="anotaciones"
+      placeholder="Opcional"
+    ></textarea>
+  </div>
+
+  <!-- ✅ Preview de la foto -->
+  <div class="image-preview" *ngIf="fotoPreview">
+    <img [src]="fotoPreview" alt="Foto del consumo" />
+  </div>
+
+  <!-- ✅ Subir foto -->
+  <div class="form-group">
+    <label>Foto del consumo (opcional)</label>
+    <input
+      type="file"
+      accept="image/*"
+      (change)="onSelectFile($event)"
+    />
+  </div>
+
+  <!-- ✅ Botones -->
+  <div class="btn-group">
+    <button class="btn save" (click)="guardar()">Guardar</button>
+    <button class="btn cancel" (click)="cancelar()">Cancelar</button>
+  </div>
+
+</div>

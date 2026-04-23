@@ -1,0 +1,54 @@
+<!-- ✅ HEADER SOLO EN MÓVIL -->
+<header class="app-header mobile-only">
+  <h1>📜 Historial de ramen</h1>
+</header>
+
+<!-- ✅ HEADER SOLO EN WEB -->
+<div class="web-header">
+  <h1>📜 Historial de ramen</h1>
+</div>
+
+<div class="history-wrapper">
+
+  <!-- ✅ Si no hay datos -->
+  <p class="empty" *ngIf="historial.length === 0">
+    No tienes ramen registrados aún 🍜
+  </p>
+
+  <!-- ✅ Lista agrupada por meses -->
+<div class="month-block" *ngFor="let m of historial">
+
+  <!-- Encabezado del mes -->
+  <div class="month-header">
+    📆 {{ m.mes }}
+  </div>
+
+  <!-- Lista de días dentro del mes -->
+  <div class="day-block" *ngFor="let d of m.dias">
+
+    <div class="day-header">
+      📅 {{ d.fecha }}
+    </div>
+
+    <div class="consumo-card" *ngFor="let c of d.consumos">
+
+      <div class="foto">
+        <img [src]="'http://localhost:8080/' + (c.fotoConsumo || c.fotoBase)" />
+      </div>
+
+      <div class="info">
+        <h3>{{ c.nombreRamenBase }}</h3>
+        <p class="nota">⭐ {{ c.notaCalificacion || '—' }}</p>
+
+        <p class="anotaciones" *ngIf="c.anotaciones">
+          {{ c.anotaciones }}
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</div>

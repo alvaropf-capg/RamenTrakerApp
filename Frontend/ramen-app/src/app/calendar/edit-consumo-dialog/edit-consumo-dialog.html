@@ -1,0 +1,19 @@
+<h2>✏️ Editar consumo</h2>
+
+<label>Nota (0–10):</label>
+<input type="number" min="0" max="10" [(ngModel)]="nota">
+
+<label>Anotaciones:</label>
+<textarea [(ngModel)]="anotaciones"></textarea>
+
+<label>Foto del consumo:</label>
+<input type="file" (change)="onSelectFile($event)">
+
+<div *ngIf="fotoPreview" class="preview-container">
+  <img [src]="fotoPreview" class="preview">
+</div>
+
+<div class="actions">
+  <button class="cancel" (click)="cancelar()">Cancelar</button>
+  <button class="save" (click)="guardar()">Guardar</button>
+</div>

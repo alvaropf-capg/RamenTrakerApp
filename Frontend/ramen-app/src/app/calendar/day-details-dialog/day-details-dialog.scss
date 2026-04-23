@@ -1,0 +1,170 @@
+/* ===========================
+   ✅ */   ✅ LISTA SCROLLEABLE
+.ramen-list {
+  max-height: calc(3 * 90px + 2 * 12px);
+  overflow-y: auto;
+  padding-right: 6px;
+  margin-bottom: 20px;
+}
+
+/* ===========================
+   ✅ TARJETAS: ESTILO RAMENTRACK
+=========================== */
+.ramen-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+
+  padding: 12px;
+  margin-bottom: 14px;
+
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+  position: relative;
+}
+
+/* ===========================
+   ✅ IMAGEN PERFECTA
+=========================== */
+.ramen-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+/* ===========================
+   ✅ INFO
+=========================== */
+.info {
+  flex: 1;
+  text-align: left;
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+  }
+
+  p {
+    margin: 3px 0 0;
+    font-size: 0.9rem;
+    color: #555;
+  }
+
+  .anotaciones {
+    margin-top: 4px;
+    font-size: 0.85rem;
+    color: #777;
+    white-space: pre-wrap;
+  }
+}
+
+.subtitle {
+  margin-left: 12%;
+}
+
+/* ===========================
+   ✅ MENÚ CONTEXTUAL
+=========================== */
+.menu-container {
+  margin-left: auto;
+  position: relative;
+}
+
+.menu-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  padding: 4px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #444;
+}
+
+.menu-btn:hover {
+  background: #f4f4f4;
+}
+
+.menu {
+  position: absolute;
+  top: 26px;
+  right: 0;
+
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  min-width: 130px;
+  z-index: 40;
+}
+
+.menu button {
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  font-size: 0.92rem;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.menu button:hover {
+  background: #f5f5f5;
+}
+
+.menu .delete {
+  color: #d9534f !important;
+}
+
+/* ===========================
+   ✅ BOTÓN AÑADIR — NUEVO ESTILO
+=========================== */
+.btn-add {
+  width: 100%;
+  background: #e76f51;          /* naranja oficial RamenTrack */
+  color: white;
+  border: none;
+
+  padding: 14px 18px;
+  border-radius: 12px;
+
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  transition: background 0.2s, transform 0.12s ease;
+}
+
+.btn-add:hover {
+  background: #d45a3d;
+}
+
+.btn-add:active {
+  transform: scale(0.97);
+}
+
+/* ===========================
+   ✅ RESPONSIVE MÓVIL
+=========================== */
+@media (max-width: 480px) {
+  .ramen-card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .ramen-card {
+    padding: 10px;
+    gap: 10px;
+  }
+}

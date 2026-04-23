@@ -1,0 +1,51 @@
+<div class="modal-wrapper">
+
+  <h2 class="modal-title">🍜 Crear nuevo ramen</h2>
+
+  <!-- Nombre -->
+  <div class="form-group">
+    <label>Nombre del ramen</label>
+    <input type="text" [(ngModel)]="nombre" placeholder="Ej. Shin Ramyun">
+  </div>
+
+  <!-- Marca -->
+  <div class="form-group">
+    <label>Marca</label>
+    <input type="text" [(ngModel)]="marca" placeholder="Ej. Nongshim">
+  </div>
+
+  <!-- Switches: Casero / Picante -->
+  <div class="switch-row">
+    <span>Es casero</span>
+    <label class="switch">
+      <input type="checkbox" [(ngModel)]="casero">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="switch-row">
+    <span>Es picante</span>
+    <label class="switch">
+      <input type="checkbox" [(ngModel)]="picante">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Foto -->
+  <div class="form-group image-group">
+    <label>Foto del ramen (opcional)</label>
+
+    <div class="image-preview" *ngIf="fotoPreview">
+      <img [src]="fotoPreview" />
+    </div>
+
+    <input type="file" accept="image/*" (change)="onFileSelected($event)">
+  </div>
+
+  <!-- Botones -->
+  <div class="btn-group">
+    <button class="btn save" (click)="guardar()">Guardar ramen</button>
+    <button class="btn cancel" (click)="cancelar()">Cancelar</button>
+  </div>
+
+</div>

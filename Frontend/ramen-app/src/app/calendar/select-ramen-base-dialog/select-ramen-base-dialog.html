@@ -1,0 +1,42 @@
+<div class="modal-wrapper">
+
+  <h2 class="modal-title">📚 Elegir ramen existente</h2>
+  <p class="subtitle">Selecciona un ramen de la lista</p>
+
+  <!-- Loading -->
+  <div class="loading" *ngIf="ramenList === null">
+    Cargando ramen…
+  </div>
+
+  <!-- Grid de ramen base -->
+  <div class="grid" *ngIf="ramenList !== null">
+
+    <div class="card" *ngFor="let r of ramenList">
+
+      <!-- Al hacer click en la card → seleccionar ramen -->
+      <div class="click-area" (click)="selectRamen(r)">
+
+        <div class="ramen-image">
+          <img [src]="'http://localhost:8080/' + r.fotoBase" alt="foto ramen">
+        </div>
+
+        <div class="info">
+          <h3>{{ r.nombre }}</h3>
+          <p>{{ r.marca }}</p>
+        </div>
+
+      </div>
+
+      <!-- Botón borrar → NO dispara selectRamen -->
+      <button class="delete-btn"
+              (click)="borrarRamen(r); $event.stopPropagation()">
+        ❌
+      </button>
+
+    </div>
+
+  </div>
+
+  <button class="cancel-btn" (click)="cancelar()">Cancelar</button>
+
+</div>

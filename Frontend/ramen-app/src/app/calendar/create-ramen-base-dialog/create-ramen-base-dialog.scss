@@ -1,0 +1,151 @@
+/* ✅ Contenedor general */
+.modal-wrapper {
+  padding: 24px 26px;
+  text-align: center;
+}
+
+/* ✅ Borde bonito del modal (usa panelClass: ramen-modal) */
+:host ::ng-deep .ramen-modal .mat-mdc-dialog-container {
+  border-radius: 18px !important;
+  padding: 0 !important;
+}
+
+/* ✅ Título */
+.modal-title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #333;
+}
+
+/* ✅ Inputs */
+.form-group {
+  text-align: left;
+  margin-bottom: 18px;
+
+  label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #444;
+  }
+
+  input[type="text"],
+  input[type="file"] {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+
+    &:focus {
+      border-color: #e76f51;
+      outline: none;
+    }
+  }
+}
+
+/* ✅ Imagen */
+.image-group {
+  .image-preview {
+    margin: 10px 0;
+    text-align: center;
+
+    img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+  }
+}
+
+/* ✅ Switch moderno */
+.switch-row {
+  margin: 14px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  span {
+    font-size: 1rem;
+    color: #444;
+  }
+}
+
+.switch {
+  position: relative;
+  width: 44px;
+  height: 24px;
+
+  input {
+    display: none;
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: #ccc;
+    transition: 0.3s;
+    border-radius: 24px;
+
+    &:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background: white;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+  }
+
+  input:checked + .slider {
+    background: #e76f51;
+  }
+
+  input:checked + .slider:before {
+    transform: translateX(20px);
+  }
+}
+
+/* ✅ Botones */
+.btn-group {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.save {
+  background: #e76f51;
+  color: white;
+
+  &:hover {
+    background: #d45a3d;
+  }
+}
+
+.cancel {
+  background: #eee;
+
+  &:hover {
+    background: #ddd;
+  }
+}

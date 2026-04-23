@@ -1,0 +1,18 @@
+<!-- ✅ Header SOLO en móvil -->
+<header class="app-header mobile-only">
+  <h1>🍜 RamenTrack</h1>
+</header>
+
+
+<div class="calendar-container">
+  <full-calendar
+    #calendar
+    [options]="calendarOptions">
+  </full-calendar>
+</div>
+
+<div class="add-ramen-btn-container">
+  <button class="add-btn" (click)="openAddRamenMenu()">
+    ➕ Añadir ramen comido
+  </button>
+</div>

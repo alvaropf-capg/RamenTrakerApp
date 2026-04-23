@@ -1,0 +1,191 @@
+
+.app-header {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .app-header.mobile-only {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 60px;
+
+    background: #e76f51;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9999;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  }
+}
+
+/* ============================================
+   ✅ HEADER WEB (barra naranja como calendar-page)
+============================================ */
+.web-header {
+  display: none;
+}
+
+@media (min-width: 481px) {
+  .web-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e76f51;
+    color: white;
+
+    padding: 16px 0;
+    margin: 0 auto 20px auto;
+
+    max-width: 850px;
+    border-radius: 12px;
+    font-size: 1.7rem;
+    font-weight: 700;
+
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+  }
+}
+
+/* ============================================
+   ✅ CONTENEDOR PRINCIPAL
+============================================ */
+.history-wrapper {
+  padding: 22px;
+  max-width: 850px;
+  margin: 0 auto;
+  position: relative;
+}
+
+@media (max-width: 480px) {
+  .history-wrapper {
+    margin-top: 60px; /* espacio para header móvil */
+  }
+}
+
+/* ============================================
+   ✅ BLOQUE DE MES
+============================================ */
+.month-block {
+  margin-bottom: 40px;
+}
+
+/* Título del mes */
+.month-header {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #e76f51;
+
+  margin: 0 0 16px 0;
+  padding-left: 10px;
+
+  border-left: 5px solid #e76f51;
+}
+
+/* ============================================
+   ✅ BLOQUE DE DÍA
+============================================ */
+.day-block {
+  margin-bottom: 28px;
+}
+
+.day-header {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+
+  margin-bottom: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  opacity: 0.9;
+}
+
+/* ============================================
+   ✅ TARJETA DE CONSUMO — estilo profesional
+============================================ */
+.consumo-card {
+  display: flex;
+  gap: 12px;
+
+  background: white;
+  padding: 12px;
+
+  border-radius: 14px;
+  margin-bottom: 14px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.consumo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+/* ============================================
+   ✅ IMAGEN DEL RAMEN
+============================================ */
+.foto {
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   ✅ INFO DEL RAMEN
+============================================ */
+.info {
+  flex: 1;
+}
+
+.info h3 {
+  margin: 0 0 4px 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.nota {
+  margin: 3px 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.anotaciones {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* ============================================
+   ✅ MENSAJE VACÍO
+============================================ */
+.empty {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1rem;
+  color: #999;
+}

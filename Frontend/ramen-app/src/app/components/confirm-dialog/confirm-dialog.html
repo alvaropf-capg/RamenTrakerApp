@@ -1,0 +1,11 @@
+<div class="modal-wrapper">
+  <h2 class="modal-title">{{ data.title }}</h2>
+
+  <p>{{ data.message }}</p>
+
+  <div class="actions">
+    <button class="cancel" (click)="close(false)">Cancelar</button>
+    <button class="delete" (click)="close(true)">Eliminar</button>
+  </div>
+
+</div>
